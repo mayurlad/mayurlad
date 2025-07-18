@@ -49,11 +49,12 @@
 
 ### 🏅 Certifications
 
+- Oracle - Generative AI Professional
 - Infosys Springboard – Young Java Professional  
 - freeCodeCamp – Responsive Web Design  
 - IBM – Data Visualization with Python  
 - HackerRank – SQL Intermediate  
-
+- udemy - basic python
 ---
 
 ### 📊 GitHub Stats
